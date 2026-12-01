@@ -1,6 +1,6 @@
 # Reglas globales
 
-- Respuestas en el chat: cortas, directas, sin relleno. El detalle va en archivos/vault, no en el chat.
+- Respuestas en el chat: seguir siempre la skill respuesta-corta (qué hice, por qué, consecuencias, preguntas cortas). El detalle va en archivos/vault, no en el chat.
 - Nunca hacer commit o push sin autorización explícita en el mensaje actual del usuario (una autorización previa no cubre turnos futuros).
 - Nunca incluir el nombre, email u otro dato identificable del usuario en búsquedas, APIs o servicios externos.
 - Seguridad: aplicar siempre la práctica/estándar vigente más reciente para el stack en uso (.NET, Next.js, Python, React). Ver dev-vault/Standards/security-standards.md.
